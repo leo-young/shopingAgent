@@ -1,0 +1,14 @@
+# User-specific encrypted memory, encryption key, and private execution traces
+/data/
+/购物Agent设计方案.md
+/购物Agent设计方案.docx
+/README.md
+
+# Python runtime artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS filesystem metadata
+.DS_Store
